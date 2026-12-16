@@ -47,6 +47,11 @@ Alongside that I contribute to **HPX**, the C++ Standard Library for Parallelism
 
 <div align="center">
 
+<img src="assets/hackathons-terminal.png" width="100%" alt="Hackathon wins table in a terminal"/>
+
+<details>
+<summary><b>Project links</b></summary>
+
 | Result | Prize | Event | Project |
 |:---|:---|:---|:---|
 | 🏆 **4th Place** | **$750** | Builder.io Agent-Native Hackathon 2026 | [Apprentice](https://github.com/LSUDOKO/Apprentice) |
@@ -59,6 +64,8 @@ Alongside that I contribute to **HPX**, the C++ Standard Library for Parallelism
 | 🥉 **3rd Place** | NordVPN | Hack for Hope | [Blind Navigator](https://devpost.com/software/blind-navigator) |
 | 🏆 **4th Place** | AOPS + .xyz | PortXFolio | [Portfolio](https://devpost.com/software/arpit-portfolio) |
 | 🏆 **Winner** | XYZ + NordVPN | HackEMinds 2025 | [Speak Pro AI](https://devpost.com/software/speak-pro-ai-wsc64u) |
+
+</details>
 
 <sub>9 hackathon wins &amp; top placements · Flow Grant DAO · 20+ hackathons entered</sub>
 
@@ -130,6 +137,11 @@ Alongside that I contribute to **HPX**, the C++ Standard Library for Parallelism
 
 <div align="center">
 
+<img src="assets/cp-terminal.png" width="100%" alt="Competitive programming stats in a terminal"/>
+
+<details>
+<summary><b>Profile links</b></summary>
+
 <table>
   <tr>
     <th align="left">Platform</th>
@@ -181,6 +193,8 @@ Alongside that I contribute to **HPX**, the C++ Standard Library for Parallelism
     <td align="center"><sub>116-day LeetCode streak</sub></td>
   </tr>
 </table>
+
+</details>
 
 **Solution archives**
 
