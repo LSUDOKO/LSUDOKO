@@ -248,11 +248,13 @@ Arch Linux with Hyprland, riced by hand: JaKooLit dots, end-4's Quickshell *ii* 
 
 ### Neovim
 
-My own config, [**LSUDOKO_nvim**](https://github.com/LSUDOKO/LSUDOKO_nvim): lazy.nvim, 42 plugins, 13 language servers, ~31 ms startup, duskfox theme.
+My own config, [**LSUDOKO_nvim**](https://github.com/LSUDOKO/LSUDOKO_nvim): lazy.nvim, 44 plugins, 13 language servers, ~65 ms startup. Transparent **catppuccin mocha**, a snacks.nvim dashboard with a Gengar colorscript, a floating noice command line, a rounded bubble statusline, rainbow brackets and animated indent guides.
 
-| Dashboard | Editing Rust with the file tree |
-|:---:|:---:|
-| <img src="assets/setup/nvim-dashboard.jpg" width="100%"/> | <img src="assets/setup/nvim-code.jpg" width="100%"/> |
+<img src="assets/setup/nvim-dashboard.jpg" width="100%" alt="Neovim dashboard"/>
+
+| Editing Rust with the file tree | Floating command line | Which-key menu |
+|:---:|:---:|:---:|
+| <img src="assets/setup/nvim-code.jpg" width="100%"/> | <img src="assets/setup/nvim-cmdline.jpg" width="100%"/> | <img src="assets/setup/nvim-whichkey.jpg" width="100%"/> |
 
 ### Claude Code
 
