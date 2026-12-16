@@ -4,6 +4,8 @@
 
 <br/>
 
+<img src="assets/banner.gif" width="100%" alt="banner"/>
+
 <a href="https://arpitporfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=white"/></a>
 <a href="https://www.linkedin.com/in/arpit-singh-1a857b2a9"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="https://x.com/_arpit1"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"/></a>
@@ -98,168 +100,20 @@ reach_me:   adoranto737@gmail.com
 
 > Most recent first. Every project is public and open source.
 
-<table>
-  <tr>
-    <td width="50%" valign="top" align="center">
-      <img src="assets/logos/apprentice.png" width="64" alt="Apprentice logo"/>
-      <h3><a href="https://github.com/LSUDOKO/Apprentice">Apprentice</a></h3>
-      <sub>🏆 <b>4th Place · $750</b> · Builder.io Agent-Native Hackathon 2026</sub>
-      <p>An agent that learns your issue triage by watching you work. Every click becomes a typed demonstration, repeated patterns become editable playbooks, and the agent proves itself with backtests and regression tests before it earns autonomy on a trust ladder.</p>
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Agent--Native-DDF26B?style=flat-square&logoColor=black"/>
-      <img src="https://img.shields.io/badge/Human--in--the--loop-7C3AED?style=flat-square"/>
-      <br/>
-      <a href="https://github.com/LSUDOKO/Apprentice"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white"/></a>
-      <a href="https://apprentice-agent.pages.dev"><img src="https://img.shields.io/badge/Website-28a745?style=flat-square&logo=cloudflare&logoColor=white"/></a>
-      <a href="https://clips.agent-native.com/share/77mChMteEQ6M"><img src="https://img.shields.io/badge/Demo%20Film-0B0D08?style=flat-square&logo=youtube&logoColor=white"/></a>
-    </td>
-    <td width="50%" valign="top" align="center">
-      <img src="assets/logos/reroom.png" width="64" alt="ReRoom logo"/>
-      <h3><a href="https://github.com/LSUDOKO/ReRoom">ReRoom</a> &amp; <a href="https://github.com/LSUDOKO/ReRoom-MR">ReRoom MR</a></h3>
-      <sub>Manycore Aholo Global 3D AI Hackathon 2026</sub>
-      <p>Scan it, remix it, live in it. Redesign your real room in 3D with real-size AI furniture whose doors and drawers open, walk through it in the browser or in VR, and export to GLB or USDZ. The MR edition lets you furnish your room on Meta Quest with your hands alone.</p>
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white"/>
-      <img src="https://img.shields.io/badge/WebXR-1B68FC?style=flat-square&logo=meta&logoColor=white"/>
-      <br/>
-      <a href="https://github.com/LSUDOKO/ReRoom"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white"/></a>
-      <a href="https://reroom.adoranto737.workers.dev"><img src="https://img.shields.io/badge/Live%20Studio-28a745?style=flat-square&logo=cloudflare&logoColor=white"/></a>
-      <a href="https://reroom-mr.adoranto737.workers.dev/xr"><img src="https://img.shields.io/badge/Open%20on%20Quest-1B68FC?style=flat-square&logo=meta&logoColor=white"/></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top" align="center">
-      <img src="assets/logos/pharmakon.png" width="64" alt="Pharmakon logo"/>
-      <h3><a href="https://github.com/LSUDOKO/Pharmakon">Pharmakon</a></h3>
-      <sub>EthnoHack 2026 · Traditional Knowledge track</sub>
-      <p>Two thousand years of Greek plant medicine, measured. Maps Dioscorides' 1st-century Greek to probable modern species, compounds and targets, then ranks untested research leads with explicit uncertainty. Ships as a website, an MCP server and a JSON API, with a citable DOI.</p>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-      <img src="https://img.shields.io/badge/MCP-000000?style=flat-square"/>
-      <img src="https://img.shields.io/badge/Cheminformatics-17744F?style=flat-square"/>
-      <br/>
-      <a href="https://github.com/LSUDOKO/Pharmakon"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white"/></a>
-      <a href="https://pharmakon.adoranto737.workers.dev"><img src="https://img.shields.io/badge/Live%20Site-28a745?style=flat-square&logo=cloudflare&logoColor=white"/></a>
-      <a href="https://youtu.be/d-kbvFd2K04"><img src="https://img.shields.io/badge/Film-FF0000?style=flat-square&logo=youtube&logoColor=white"/></a>
-    </td>
-    <td width="50%" valign="top" align="center">
-      <img src="assets/logos/boardloop.png" width="64" alt="BoardLoop logo"/>
-      <h3><a href="https://github.com/LSUDOKO/BoardLoop">BoardLoop</a></h3>
-      <sub>Hermes Agent plugin for hardware</sub>
-      <p>The agent doesn't just write firmware, it proves it works. Writes ESP32 and Arduino code, compiles it with arduino-cli, runs it on a simulated circuit in Wokwi, fixes what fails, then flashes your real board only after you approve.</p>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-      <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white"/>
-      <br/>
-      <a href="https://github.com/LSUDOKO/BoardLoop"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white"/></a>
-      <a href="https://boardloop.pages.dev"><img src="https://img.shields.io/badge/Website-28a745?style=flat-square&logo=cloudflare&logoColor=white"/></a>
-      <a href="https://youtu.be/rmpxsMKtOE4"><img src="https://img.shields.io/badge/Demo-FF0000?style=flat-square&logo=youtube&logoColor=white"/></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top" align="center">
-      <img src="assets/logos/foreman.png" width="64" alt="Foreman logo"/>
-      <h3><a href="https://github.com/LSUDOKO/Foreman">Foreman</a></h3>
-      <sub>SERV Hackathon Edition 02 · Kite track</sub>
-      <p>An outcome agent paid only for proven results. It phones a clinic's no-show patients, rebooks them in the real Cal.com calendar, and hires phone and proof-oracle agents over x402 on Kite, settling per verified rebooking.</p>
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-      <img src="https://img.shields.io/badge/x402-0E0E0E?style=flat-square"/>
-      <img src="https://img.shields.io/badge/Agent%20Economy-7C3AED?style=flat-square"/>
-      <br/>
-      <a href="https://github.com/LSUDOKO/Foreman"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white"/></a>
-      <a href="https://foreman-agent.pages.dev"><img src="https://img.shields.io/badge/Website-28a745?style=flat-square&logo=cloudflare&logoColor=white"/></a>
-    </td>
-    <td width="50%" valign="top" align="center">
-      <img src="assets/logos/reins.png" width="64" alt="Reins logo"/>
-      <h3><a href="https://github.com/LSUDOKO/Reins">Reins</a></h3>
-      <sub>NEAR Hackathon 2026 · AI Security &amp; Agent Economy</sub>
-      <p>Give your agent a spending limit, not your keys. The agent holds a NEAR function-call key that can only ask; the contract holds the rules. Works for NEAR, NEP-141 stablecoins and other chains through Chain Signatures. MCP-ready.</p>
-      <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white"/>
-      <img src="https://img.shields.io/badge/NEAR-00C08B?style=flat-square&logo=near&logoColor=white"/>
-      <img src="https://img.shields.io/badge/MCP-000000?style=flat-square"/>
-      <br/>
-      <a href="https://github.com/LSUDOKO/Reins"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white"/></a>
-      <a href="https://reins.adoranto737.workers.dev"><img src="https://img.shields.io/badge/Live%20Console-28a745?style=flat-square&logo=cloudflare&logoColor=white"/></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top" align="center">
-      <img src="assets/logos/cargoflow.png" width="64" alt="CargoFlow logo"/>
-      <h3><a href="https://github.com/LSUDOKO/CargoFlow">CargoFlow</a></h3>
-      <sub>Colosseum Crypto World's Fair · Robinhood Chain track</sub>
-      <p>Evidence-gated working capital for physical trade finance. USDG escrow whose tranches release only on verified shipment evidence, with ZK recovery, an advisory AI monitor and a published SDK and MCP server. 700+ tests across contracts, circuits and frontend.</p>
-      <img src="https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white"/>
-      <img src="https://img.shields.io/badge/ZK-C6F432?style=flat-square&logoColor=black"/>
-      <img src="https://img.shields.io/badge/npm%20SDK-CB3837?style=flat-square&logo=npm&logoColor=white"/>
-      <br/>
-      <a href="https://github.com/LSUDOKO/CargoFlow"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white"/></a>
-      <a href="https://cargoflow.adoranto737.workers.dev"><img src="https://img.shields.io/badge/Live%20App-28a745?style=flat-square&logo=cloudflare&logoColor=white"/></a>
-    </td>
-    <td width="50%" valign="top" align="center">
-      <img src="assets/logos/vericanopy.png" width="64" alt="VeriCanopy logo"/>
-      <h3><a href="https://github.com/LSUDOKO/VeriCanopy">VeriCanopy</a></h3>
-      <sub>IEEE ClimateChain Global Hackathon 2026</sub>
-      <p>Forest carbon credits that prove themselves. Satellite AI scores each forest, zkML proofs are verified on-chain on Base Sepolia, evidence is signed with post-quantum ML-DSA-65, and an MCP server lets agents audit any credit.</p>
-      <img src="https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white"/>
-      <img src="https://img.shields.io/badge/zkML-B6FE00?style=flat-square&logoColor=black"/>
-      <img src="https://img.shields.io/badge/Base-0052FF?style=flat-square&logo=coinbase&logoColor=white"/>
-      <br/>
-      <a href="https://github.com/LSUDOKO/VeriCanopy"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white"/></a>
-      <a href="https://vericanopy.vercel.app"><img src="https://img.shields.io/badge/Live%20App-28a745?style=flat-square&logo=vercel&logoColor=white"/></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top" align="center">
-      <img src="assets/logos/tally.png" width="64" alt="Tally logo"/>
-      <h3><a href="https://github.com/LSUDOKO/Tally">Tally</a></h3>
-      <sub>CLOCK IN · Solana Mobile Hackathon</sub>
-      <p>Let your agent pay, only for what tallies. An AI agent may pay only for an item a merchant signed, at the signed price, to the registered merchant, inside your rules. A Solana program checks every payment and anything else reverts.</p>
-      <img src="https://img.shields.io/badge/Solana-9945FF?style=flat-square&logo=solana&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white"/>
-      <img src="https://img.shields.io/badge/MCP-000000?style=flat-square"/>
-      <br/>
-      <a href="https://github.com/LSUDOKO/Tally"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white"/></a>
-      <a href="https://youtu.be/Bj0FDTXTpZA"><img src="https://img.shields.io/badge/Demo-FF0000?style=flat-square&logo=youtube&logoColor=white"/></a>
-    </td>
-    <td width="50%" valign="top" align="center">
-      <img src="assets/logos/fairnest.png" width="64" alt="FairNest logo"/>
-      <h3><a href="https://github.com/LSUDOKO/FairNest">FairNest</a></h3>
-      <sub>NEAR Hackathon 2026 · NFTs &amp; Real-World Money</sub>
-      <p>Rent security-deposit escrow where the deposit is a NEP-171 NFT that moves with the tenant. Itemised claims with evidence, line-by-line disputes, a neutral arbiter and deadlines, so nobody can sit on the money.</p>
-      <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white"/>
-      <img src="https://img.shields.io/badge/NEAR-00C08B?style=flat-square&logo=near&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
-      <br/>
-      <a href="https://github.com/LSUDOKO/FairNest"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white"/></a>
-      <a href="https://fairnest.adoranto737.workers.dev"><img src="https://img.shields.io/badge/Live%20App-28a745?style=flat-square&logo=cloudflare&logoColor=white"/></a>
-      <a href="https://youtu.be/cMCJI5074Dw"><img src="https://img.shields.io/badge/Demo-FF0000?style=flat-square&logo=youtube&logoColor=white"/></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top" align="center">
-      <img src="assets/logos/pehra.png" width="64" alt="Pehra logo"/>
-      <h3><a href="https://github.com/LSUDOKO/Pehra">Pehra</a></h3>
-      <sub>Heat safety for India's outdoor workers</sub>
-      <p>Turns the free weather forecast into WBGT work-rest plans in Hindi, on WhatsApp, with Hindi phone calls for alerts. Sites without a smartphone get a ₹600 Site Box on AWS IoT Core with a live 3D digital twin.</p>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-      <img src="https://img.shields.io/badge/AWS%20IoT-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white"/>
-      <img src="https://img.shields.io/badge/WhatsApp-25D366?style=flat-square&logo=whatsapp&logoColor=white"/>
-      <br/>
-      <a href="https://github.com/LSUDOKO/Pehra"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white"/></a>
-    </td>
-    <td width="50%" valign="top" align="center">
-      <img src="assets/logos/phonesenses.png" width="64" alt="Phone Senses logo"/>
-      <h3><a href="https://github.com/LSUDOKO/Phone-Senses">Phone Senses</a></h3>
-      <sub>Hermes Agent plugin for Android</sub>
-      <p>Gives an agent the senses of your own Android phone through Termux:API: notifications, SMS, UPI money, a live scam tripwire and find-my-phone. One API call per question instead of screenshots and taps, and it asks before it sends anything.</p>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Android-34A853?style=flat-square&logo=android&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Termux-000000?style=flat-square"/>
-      <br/>
-      <a href="https://github.com/LSUDOKO/Phone-Senses"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white"/></a>
-      <a href="https://phone-senses.pages.dev"><img src="https://img.shields.io/badge/Website-28a745?style=flat-square&logo=cloudflare&logoColor=white"/></a>
-    </td>
-  </tr>
-</table>
+| Project | What it does | Stack | Links |
+|:---|:---|:---|:---|
+| **[Apprentice](https://github.com/LSUDOKO/Apprentice)** | An agent that learns your issue triage by watching you work. <br/><sub>4th Place · $750 · Builder.io Agent-Native Hackathon 2026</sub> | TypeScript · Agent-Native · Human-in-the-loop | [Website](https://apprentice-agent.pages.dev) · [Demo Film](https://clips.agent-native.com/share/77mChMteEQ6M) |
+| **[ReRoom](https://github.com/LSUDOKO/ReRoom)** & **[ReRoom MR](https://github.com/LSUDOKO/ReRoom-MR)** | Scan it, remix it, live in it. <br/><sub>Manycore Aholo Global 3D AI Hackathon 2026</sub> | TypeScript · Three.js · WebXR | [Live Studio](https://reroom.adoranto737.workers.dev) · [Open on Quest](https://reroom-mr.adoranto737.workers.dev/xr) |
+| **[Pharmakon](https://github.com/LSUDOKO/Pharmakon)** | Two thousand years of Greek plant medicine, measured. <br/><sub>EthnoHack 2026 · Traditional Knowledge track</sub> | Python · MCP · Cheminformatics | [Live Site](https://pharmakon.adoranto737.workers.dev) · [Film](https://youtu.be/d-kbvFd2K04) |
+| **[BoardLoop](https://github.com/LSUDOKO/BoardLoop)** | The agent doesn't just write firmware, it proves it works. <br/><sub>Hermes Agent plugin for hardware</sub> | Python · ESP32 · Arduino | [Website](https://boardloop.pages.dev) · [Demo](https://youtu.be/rmpxsMKtOE4) |
+| **[Foreman](https://github.com/LSUDOKO/Foreman)** | An outcome agent paid only for proven results. <br/><sub>SERV Hackathon Edition 02 · Kite track</sub> | TypeScript · x402 · Agent Economy | [Website](https://foreman-agent.pages.dev) |
+| **[Reins](https://github.com/LSUDOKO/Reins)** | Give your agent a spending limit, not your keys. <br/><sub>NEAR Hackathon 2026 · AI Security &amp; Agent Economy</sub> | Rust · NEAR · MCP | [Live Console](https://reins.adoranto737.workers.dev) |
+| **[CargoFlow](https://github.com/LSUDOKO/CargoFlow)** | Evidence-gated working capital for physical trade finance. <br/><sub>Colosseum Crypto World's Fair · Robinhood Chain track</sub> | Solidity · ZK · npm SDK | [Live App](https://cargoflow.adoranto737.workers.dev) |
+| **[VeriCanopy](https://github.com/LSUDOKO/VeriCanopy)** | Forest carbon credits that prove themselves. <br/><sub>IEEE ClimateChain Global Hackathon 2026</sub> | Solidity · zkML · Base | [Live App](https://vericanopy.vercel.app) |
+| **[Tally](https://github.com/LSUDOKO/Tally)** | Let your agent pay, only for what tallies. <br/><sub>CLOCK IN · Solana Mobile Hackathon</sub> | Solana · Kotlin · MCP | [Demo](https://youtu.be/Bj0FDTXTpZA) |
+| **[FairNest](https://github.com/LSUDOKO/FairNest)** | Rent security-deposit escrow where the deposit is a NEP-171 NFT that moves with the tenant. <br/><sub>NEAR Hackathon 2026 · NFTs &amp; Real-World Money</sub> | Rust · NEAR · Next.js | [Live App](https://fairnest.adoranto737.workers.dev) · [Demo](https://youtu.be/cMCJI5074Dw) |
+| **[Pehra](https://github.com/LSUDOKO/Pehra)** | Turns the free weather forecast into WBGT work-rest plans in Hindi, on WhatsApp, with Hindi phone calls for alerts. <br/><sub>Heat safety for India's outdoor workers</sub> | Python · AWS IoT · WhatsApp | — |
+| **[Phone Senses](https://github.com/LSUDOKO/Phone-Senses)** | Gives an agent the senses of your own Android phone through Termux:API: notifications, SMS, UPI money, a live scam tripwire and find-my-phone. <br/><sub>Hermes Agent plugin for Android</sub> | Python · Android · Termux | [Website](https://phone-senses.pages.dev) |
 
 ### Agent Infrastructure & Protocols
 
@@ -371,40 +225,45 @@ reach_me:   adoranto737@gmail.com
 
 ## Open Source
 
-### HPX (STE||AR Group)
-
-> Contributing to **HPX**, the C++ Standard Library for Parallelism and Concurrency.
-
-| PR | Area | Contribution |
+| Project | Role | What I do |
 |:---|:---|:---|
-| [#7036](https://github.com/STEllAR-GROUP/hpx/pull/7036) | API | Implemented missing standard methods on `hpx::compute::vector` (`assign`, `at()`, reverse iterators), improving `std::vector` compatibility |
-| [#7041](https://github.com/STEllAR-GROUP/hpx/pull/7041) | Exception safety | Replaced raw allocation with `std::shared_ptr` in `options_description_easy_init`, preventing leaks on throw |
-| [#7046](https://github.com/STEllAR-GROUP/hpx/pull/7046) | Memory safety | Eliminated unsafe `std::strcat` in `print.cpp` in favour of bounds-safe string operations |
-| [#7116](https://github.com/STEllAR-GROUP/hpx/pull/7116) | CI | Refactored `build-and-test.yml` into a matrix job plus a reusable composite action |
-| [#7120](https://github.com/STEllAR-GROUP/hpx/pull/7120) | Testing | Fixed exact test matching in container-algorithm CI shards for deterministic runs |
-| [#7125](https://github.com/STEllAR-GROUP/hpx/pull/7125) | Serialization | Replaced `std::shared_ptr<double[]>` with `serialize_buffer<double>` in `1d_stencil_5`, clarifying buffer ownership |
+| **[HPX](https://github.com/STEllAR-GROUP/hpx)** · STE\|\|AR Group | Contributor | Contributor to the C++ Standard Library for Parallelism and Concurrency: API, memory safety, CI and testing. Also built [hpx-ci-diagnostics](https://github.com/LSUDOKO/hpx-ci-diagnostics) to reproduce flaky tests |
+| **[Magma](https://github.com/magma/magma)** · Linux Foundation | LFX Mentee 2025 | Distributed 4G/5G mobile core: telecom protocols (3GPP, GTP, DIAMETER), reliability, CI/CD |
+| **[Creative Scala](https://github.com/creativescala/terminus)** | Contributor | Terminal cursor movement and xterm.js dimension support in Terminus |
+| **Hacktoberfest 2024** | Contributor | Merged PRs across Go and Solidity projects |
 
-Also built [**hpx-ci-diagnostics**](https://github.com/LSUDOKO/hpx-ci-diagnostics), a CLI that reproduces flaky HPX tests by stressing them at varying concurrency levels and parsing HPX-specific error signatures.
+---
 
-### LFX Mentorship 2025: Magma (Linux Foundation)
+## My Setup
 
-> Selected as an official **LFX Mentee** for **Magma**, a production-grade distributed mobile core network supporting 4G/5G EPC.
+### Arch Linux
 
-- Worked on large-scale distributed systems using telecom protocols: **3GPP, GTP, DIAMETER**
-- Debugged complex networking flows and improved overall system reliability
-- Built expertise in distributed systems design, CI/CD pipelines and automated testing
-- Practised professional open-source workflow: code review, issue triage, PR lifecycle
+<div align="center">
+<img src="assets/setup/arch-collage.jpg" width="100%" alt="Arch Linux + Hyprland desktop with transparent kitty terminals"/>
+</div>
 
-<details>
-<summary><b>Earlier contributions</b></summary>
+| | |
+|:---|:---|
+| **OS** | Arch Linux · kernel 7.x |
+| **WM** | Hyprland 0.57 (Lua config) · JaKooLit dots + end-4 Quickshell *ii* shell |
+| **Terminal** | kitty · alacritty, transparent + blurred |
+| **Shell** | zsh · fastfetch · btop · cava · cmatrix · tty-clock |
+| **Theming** | wallust + matugen colours from the wallpaper · Papirus-Dark · SF fonts |
+| **Machine** | Inspiron 15 · Ryzen 7 5700U · 16 GB · 1080p @ 120 Hz |
 
-<br/>
+### Claude Code
 
-**Creative Scala, Mar 2025 to May 2025.** 2 merged PRs to the **Scala/Terminus** codebase. Implemented cursor movement via ANSI escape codes, added terminal dimension support for xterm.js, and kept full test coverage. `Scala` · `xterm.js`
+My daily driver. Heavily customised with plugins, skills, MCP servers and hooks.
 
-**Hacktoberfest, October 2024.** 5 merged PRs across Go and Solidity projects: a Git TUI status notification system on Bubble Tea's timer, contract version-history retrieval for Foundry and Hardhat, and 700+ lines of SignVault metadata structures. `Go` · `Solidity` · `Hardhat`
-
-</details>
+| | |
+|:---|:---|
+| **Model** | Claude Opus, auto mode, custom status line (cost, tokens/s, usage bar) |
+| **Plugins (40+)** | superpowers · caveman · ponytail · pstack · mattpocock-skills · agent-skills · feature-dev · context7 · playwright · vercel · supabase · clerk · stripe · sentry · diagram-design · claude-reflect · savvy-flow · skins · filetree |
+| **Web3** | ethskills · openzeppelin-skills · building-secure-contracts (Trail of Bits) · alchemy · solana-dev · metaplex |
+| **Skills (200+)** | motionmaxxing · hyperframes · remotion · anidoodle · graphify · clone-website · design-taste-frontend · scrapling · agent-reach |
+| **MCP servers (40+)** | Exa · TinyFish · Context7 · Hugging Face · Neon · draw.io · Excalidraw · Canva · Google Docs/Sheets/Slides · ElevenLabs · Vercel |
+| **Hooks** | `guard.py` blocks destructive shell commands and asks before touching secret files |
+| **Flow** | spec → plan → TDD → review, with parallel sub-agents and a knowledge graph of each codebase |
 
 ---
 
