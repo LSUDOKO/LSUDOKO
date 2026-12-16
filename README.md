@@ -1,22 +1,12 @@
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="ARPIT SINGH. Building guardrails, budgets and payment rails for autonomous AI agents. 9× hackathon winner · LFX Mentee '25 · HPX contributor · CSE @ NIT Hamirpur"/>
+# Hi, I'm Arpit Singh
 
-<br/>
+I build guardrails, budgets and payment rails for autonomous AI agents.
+
+9× hackathon winner · LFX Mentee '25 · HPX contributor · CSE @ NIT Hamirpur
 
 <img src="assets/banner.gif" width="100%" alt="banner"/>
-
-<a href="https://arpitporfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=white"/></a>
-<a href="https://www.linkedin.com/in/arpit-singh-1a857b2a9"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://x.com/_arpit1"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"/></a>
-<a href="mailto:adoranto737@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://codolio.com/profile/LSUDOKO"><img src="https://img.shields.io/badge/Codolio-F59E0B?style=for-the-badge&logoColor=white"/></a>
-<a href="https://www.youtube.com/@LSUDOKO"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/></a>
-<a href="https://t.me/ADORANRO"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white"/></a>
-<a href="https://discord.com/users/arpit7195"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white"/></a>
-<br/><br/>
-<img src="https://komarev.com/ghpvc/?username=LSUDOKO&style=flat-square&color=7C3AED&label=profile+views" alt="Profile views"/>
-<a href="https://github.com/LSUDOKO?tab=followers"><img src="https://img.shields.io/github/followers/LSUDOKO?style=flat-square&color=22D3EE&label=followers" alt="Followers"/></a>
 
 </div>
 
@@ -30,13 +20,10 @@ Most of what I build sits in one lane: **giving autonomous AI agents money, guar
 
 Alongside that I contribute to **HPX**, the C++ Standard Library for Parallelism and Concurrency, and I was an **LFX Mentee 2025** at the Linux Foundation on the Magma distributed mobile core.
 
-```yaml
-focus:      AI agent infrastructure · Web3 protocols · Distributed systems
-languages:  C++ · TypeScript · Go · Python · Rust · Solidity · Move · Scala
-currently:  Runtime guardrails and spend controls for autonomous agents
-open_to:    SWE internships · Open-source collaboration · Hackathon teams
-reach_me:   adoranto737@gmail.com
-```
+- **Focus:** AI agent infrastructure, Web3 protocols, distributed systems
+- **Languages:** C++, TypeScript, Go, Python, Rust, Solidity, Move, Scala
+- **Currently:** runtime guardrails and spend controls for autonomous agents
+- **Open to:** SWE internships, open-source collaboration, hackathon teams
 
 ---
 
@@ -44,28 +31,11 @@ reach_me:   adoranto737@gmail.com
 
 <div align="center">
 
-<table>
-  <tr>
-    <th align="center" width="33%">Hackathons</th>
-    <th align="center" width="33%">Competitive Programming</th>
-    <th align="center" width="33%">Open Source</th>
-  </tr>
-  <tr>
-    <td align="center"><h3>9</h3><sub>wins &amp; top placements</sub></td>
-    <td align="center"><h3>1,265</h3><sub>problems solved across 6 platforms</sub></td>
-    <td align="center"><h3>74</h3><sub>merged pull requests</sub></td>
-  </tr>
-  <tr>
-    <td align="center"><b>$15,600+</b> &amp; 10k FLOW in prizes and grants</td>
-    <td align="center"><b>28</b> rated contests</td>
-    <td align="center"><b>40</b> external repos contributed to</td>
-  </tr>
-  <tr>
-    <td align="center"><b>20+</b> hackathons entered</td>
-    <td align="center"><b>1610</b> CodeChef peak · <b>1372</b> Codeforces peak</td>
-    <td align="center"><b>5,500+</b> contributions in the last year</td>
-  </tr>
-</table>
+| | Highlight | Details | More |
+|:---|:---|:---|:---|
+| **Hackathons** | **9** wins & top placements | **$15,600+** & 10k FLOW in prizes and grants | **20+** hackathons entered |
+| **Competitive Programming** | **1,265** problems solved across 6 platforms | **28** rated contests | **1610** CodeChef peak · **1372** Codeforces peak |
+| **Open Source** | **74** merged pull requests | **40** external repos contributed to | **5,500+** contributions in the last year |
 
 <sub>Competitive programming figures from <a href="https://codolio.com/profile/LSUDOKO">Codolio</a> · GitHub figures from the GitHub API · November 2026</sub>
 
@@ -236,34 +206,51 @@ reach_me:   adoranto737@gmail.com
 
 ## My Setup
 
-### Arch Linux
+### Arch Linux + Hyprland
 
-<div align="center">
-<img src="assets/setup/arch-collage.jpg" width="100%" alt="Arch Linux + Hyprland desktop with transparent kitty terminals"/>
-</div>
+Arch Linux with Hyprland, riced by hand: JaKooLit dots, end-4's Quickshell *ii* shell, a Lua config, and colours pulled from the wallpaper with matugen and wallust.
+
+| Desktop | Lock screen |
+|:---:|:---:|
+| <img src="assets/setup/desktop.jpg" width="100%"/> | <img src="assets/setup/lockscreen.jpg" width="100%"/> |
+| **Transparent terminals** (fastfetch · tty-clock · cmatrix) | **App launcher** |
+| <img src="assets/setup/terminals.jpg" width="100%"/> | <img src="assets/setup/launcher.jpg" width="100%"/> |
+| **Shell settings** (wallpaper, colour scheme, bar) | **Fetch + git log** |
+| <img src="assets/setup/shell-settings.jpg" width="100%"/> | <img src="assets/setup/fetch.jpg" width="100%"/> |
 
 | | |
 |:---|:---|
-| **OS** | Arch Linux · kernel 7.x |
-| **WM** | Hyprland 0.57 (Lua config) · JaKooLit dots + end-4 Quickshell *ii* shell |
-| **Terminal** | kitty · alacritty, transparent + blurred |
-| **Shell** | zsh · fastfetch · btop · cava · cmatrix · tty-clock |
-| **Theming** | wallust + matugen colours from the wallpaper · Papirus-Dark · SF fonts |
-| **Machine** | Inspiron 15 · Ryzen 7 5700U · 16 GB · 1080p @ 120 Hz |
+| **OS** | Arch Linux |
+| **Window manager** | Hyprland 0.57, Lua config |
+| **Shell / bar** | Quickshell *ii* (end-4) on JaKooLit dots |
+| **Terminal** | kitty and alacritty, transparent with blur |
+| **Theme** | matugen + wallust colours from the wallpaper, Papirus-Dark icons, SF fonts |
+| **Lock screen** | hyprlock |
+| **Machine** | Inspiron 15 · Ryzen 7 5700U · 16 GB · 1080p 120 Hz |
+
+### Neovim
+
+My own config, [**LSUDOKO_nvim**](https://github.com/LSUDOKO/LSUDOKO_nvim): lazy.nvim, 42 plugins, 13 language servers, ~31 ms startup, duskfox theme.
+
+| Dashboard | Editing Rust with the file tree |
+|:---:|:---:|
+| <img src="assets/setup/nvim-dashboard.jpg" width="100%"/> | <img src="assets/setup/nvim-code.jpg" width="100%"/> |
 
 ### Claude Code
 
-My daily driver. Heavily customised with plugins, skills, MCP servers and hooks.
+My daily driver, with a custom **cyberpunk-neon** skin (skins plugin), a live file tree, a usage band and my own status line.
+
+<img src="assets/setup/claude-skin.jpg" width="100%" alt="Claude Code with the cyberpunk-neon skin, a chart card, a table card and the skins panel"/>
+
+| Plugins (50 enabled) | MCP servers (97) |
+|:---:|:---:|
+| <img src="assets/setup/claude-plugins.jpg" width="100%"/> | <img src="assets/setup/claude-mcp.jpg" width="100%"/> |
 
 | | |
 |:---|:---|
-| **Model** | Claude Opus, auto mode, custom status line (cost, tokens/s, usage bar) |
-| **Plugins (40+)** | superpowers · caveman · ponytail · pstack · mattpocock-skills · agent-skills · feature-dev · context7 · playwright · vercel · supabase · clerk · stripe · sentry · diagram-design · claude-reflect · savvy-flow · skins · filetree |
-| **Web3** | ethskills · openzeppelin-skills · building-secure-contracts (Trail of Bits) · alchemy · solana-dev · metaplex |
-| **Skills (200+)** | motionmaxxing · hyperframes · remotion · anidoodle · graphify · clone-website · design-taste-frontend · scrapling · agent-reach |
-| **MCP servers (40+)** | Exa · TinyFish · Context7 · Hugging Face · Neon · draw.io · Excalidraw · Canva · Google Docs/Sheets/Slides · ElevenLabs · Vercel |
+| **Favourite plugins** | superpowers · caveman · ponytail · pstack · mattpocock-skills · agent-skills · skins · filetree · claude-reflect · savvy-flow |
+| **Skills (200+)** | motionmaxxing · hyperframes · remotion · anidoodle · graphify · clone-website · design-taste-frontend · scrapling |
 | **Hooks** | `guard.py` blocks destructive shell commands and asks before touching secret files |
-| **Flow** | spec → plan → TDD → review, with parallel sub-agents and a knowledge graph of each codebase |
 
 ---
 
@@ -398,9 +385,17 @@ My daily driver. Heavily customised with plugins, skills, MCP servers and hooks.
 
 Open to SWE internships, open-source collaboration and hackathon teams.
 
-<a href="mailto:adoranto737@gmail.com"><img src="https://img.shields.io/badge/Email%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://www.linkedin.com/in/arpit-singh-1a857b2a9"><img src="https://img.shields.io/badge/Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="https://arpitporfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/arpit-singh-1a857b2a9"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://x.com/_arpit1"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"/></a>
+<a href="mailto:adoranto737@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://codolio.com/profile/LSUDOKO"><img src="https://img.shields.io/badge/Codolio-F59E0B?style=for-the-badge&logoColor=white"/></a>
+<a href="https://www.youtube.com/@LSUDOKO"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/></a>
+<a href="https://t.me/ADORANRO"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white"/></a>
+<a href="https://discord.com/users/arpit7195"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white"/></a>
+<br/><br/>
+<img src="https://komarev.com/ghpvc/?username=LSUDOKO&style=flat-square&color=7C3AED&label=profile+views" alt="Profile views"/>
+<a href="https://github.com/LSUDOKO?tab=followers"><img src="https://img.shields.io/github/followers/LSUDOKO?style=flat-square&color=22D3EE&label=followers" alt="Followers"/></a>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:A78BFA,50:22D3EE,100:A3E635&height=100&section=footer" width="100%"/>
 
