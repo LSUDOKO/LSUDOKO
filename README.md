@@ -278,40 +278,99 @@ My daily driver, with a custom **cyberpunk-neon** skin (skins plugin), a live fi
 
 <table>
   <tr>
-    <th align="left" width="150">Category</th>
-    <th align="left">Technologies</th>
+    <td width="150"><b>Languages</b></td>
+    <td>
+      <img src="https://cdn.simpleicons.org/cplusplus" width="44" height="44" alt="C++" title="C++"/>&nbsp;
+      <img src="https://cdn.simpleicons.org/c" width="44" height="44" alt="C" title="C"/>&nbsp;
+      <img src="https://cdn.simpleicons.org/typescript" width="44" height="44" alt="TypeScript" title="TypeScript"/>&nbsp;
+      <img src="https://cdn.simpleicons.org/javascript" width="44" height="44" alt="JavaScript" title="JavaScript"/>&nbsp;
+      <img src="https://cdn.simpleicons.org/go" width="44" height="44" alt="Go" title="Go"/>&nbsp;
+      <img src="https://cdn.simpleicons.org/python" width="44" height="44" alt="Python" title="Python"/>&nbsp;
+      <img src="https://cdn.simpleicons.org/rust/8b949e" width="44" height="44" alt="Rust" title="Rust"/>&nbsp;
+      <img src="https://cdn.simpleicons.org/scala" width="44" height="44" alt="Scala" title="Scala"/>&nbsp;
+      <img src="https://cdn.simpleicons.org/solidity/8b949e" width="44" height="44" alt="Solidity" title="Solidity"/>&nbsp;
+      <img src="https://cdn.simpleicons.org/kotlin" width="44" height="44" alt="Kotlin" title="Kotlin"/>&nbsp;
+    </td>
   </tr>
   <tr>
-    <td><b>Languages</b></td>
-    <td><img src="https://cdn.simpleicons.org/cplusplus" height="22" align="center"/>&nbsp;C++ &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/c" height="22" align="center"/>&nbsp;C &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/typescript" height="22" align="center"/>&nbsp;TypeScript &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/javascript" height="22" align="center"/>&nbsp;JavaScript &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/go" height="22" align="center"/>&nbsp;Go &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/python" height="22" align="center"/>&nbsp;Python &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/rust/8b949e" height="22" align="center"/>&nbsp;Rust &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/scala" height="22" align="center"/>&nbsp;Scala &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/solidity/8b949e" height="22" align="center"/>&nbsp;Solidity &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/kotlin" height="22" align="center"/>&nbsp;Kotlin</td>
+    <td width="150"><b>Frontend &amp; 3D</b></td>
+    <td>
+      <img src="https://cdn.simpleicons.org/react" width="44" height="44" alt="React" title="React"/>&nbsp;
+      <img src="https://cdn.simpleicons.org/nextdotjs/8b949e" width="44" height="44" alt="Next.js" title="Next.js"/>&nbsp;
+      <img src="https://cdn.simpleicons.org/threedotjs/8b949e" width="44" height="44" alt="Three.js" title="Three.js"/>&nbsp;
+      <img src="https://cdn.simpleicons.org/tailwindcss" width="44" height="44" alt="Tailwind CSS" title="Tailwind CSS"/>&nbsp;
+      <img src="https://cdn.simpleicons.org/redux" width="44" height="44" alt="Redux" title="Redux"/>&nbsp;
+      <img src="https://cdn.simpleicons.org/html5" width="44" height="44" alt="HTML" title="HTML"/>&nbsp;
+      <img src="https://cdn.simpleicons.org/css" width="44" height="44" alt="CSS" title="CSS"/>&nbsp;
+      <img src="https://cdn.simpleicons.org/figma" width="44" height="44" alt="Figma" title="Figma"/>&nbsp;
+    </td>
   </tr>
   <tr>
-    <td><b>Frontend &amp; 3D</b></td>
-    <td><img src="https://cdn.simpleicons.org/react" height="22" align="center"/>&nbsp;React &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/nextdotjs/8b949e" height="22" align="center"/>&nbsp;Next.js &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/threedotjs/8b949e" height="22" align="center"/>&nbsp;Three.js &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/tailwindcss" height="22" align="center"/>&nbsp;Tailwind CSS &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/redux" height="22" align="center"/>&nbsp;Redux &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/html5" height="22" align="center"/>&nbsp;HTML &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/css" height="22" align="center"/>&nbsp;CSS &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/figma" height="22" align="center"/>&nbsp;Figma</td>
+    <td width="150"><b>Backend</b></td>
+    <td>
+      <img src="https://cdn.simpleicons.org/nodedotjs" width="44" height="44" alt="Node.js" title="Node.js"/>&nbsp;
+      <img src="https://cdn.simpleicons.org/express/8b949e" width="44" height="44" alt="Express" title="Express"/>&nbsp;
+      <img src="https://cdn.simpleicons.org/django/44B78B" width="44" height="44" alt="Django" title="Django"/>&nbsp;
+      <img src="https://cdn.simpleicons.org/fastapi" width="44" height="44" alt="FastAPI" title="FastAPI"/>&nbsp;
+      <img src="https://cdn.simpleicons.org/graphql" width="44" height="44" alt="GraphQL" title="GraphQL"/>&nbsp;
+    </td>
   </tr>
   <tr>
-    <td><b>Backend</b></td>
-    <td><img src="https://cdn.simpleicons.org/nodedotjs" height="22" align="center"/>&nbsp;Node.js &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/express/8b949e" height="22" align="center"/>&nbsp;Express &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/django/44B78B" height="22" align="center"/>&nbsp;Django &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/fastapi" height="22" align="center"/>&nbsp;FastAPI &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/graphql" height="22" align="center"/>&nbsp;GraphQL</td>
+    <td width="150"><b>Databases</b></td>
+    <td>
+      <img src="https://cdn.simpleicons.org/postgresql" width="44" height="44" alt="PostgreSQL" title="PostgreSQL"/>&nbsp;
+      <img src="https://cdn.simpleicons.org/mongodb" width="44" height="44" alt="MongoDB" title="MongoDB"/>&nbsp;
+      <img src="https://cdn.simpleicons.org/mysql" width="44" height="44" alt="MySQL" title="MySQL"/>&nbsp;
+      <img src="https://cdn.simpleicons.org/sqlite" width="44" height="44" alt="SQLite" title="SQLite"/>&nbsp;
+      <img src="https://cdn.simpleicons.org/redis" width="44" height="44" alt="Redis" title="Redis"/>&nbsp;
+    </td>
   </tr>
   <tr>
-    <td><b>Databases</b></td>
-    <td><img src="https://cdn.simpleicons.org/postgresql" height="22" align="center"/>&nbsp;PostgreSQL &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/mongodb" height="22" align="center"/>&nbsp;MongoDB &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/mysql" height="22" align="center"/>&nbsp;MySQL &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/sqlite" height="22" align="center"/>&nbsp;SQLite &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/redis" height="22" align="center"/>&nbsp;Redis</td>
+    <td width="150"><b>Cloud &amp; DevOps</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=aws" width="44" height="44" alt="AWS" title="AWS"/>&nbsp;
+      <img src="https://cdn.simpleicons.org/cloudflare" width="44" height="44" alt="Cloudflare" title="Cloudflare"/>&nbsp;
+      <img src="https://cdn.simpleicons.org/vercel/8b949e" width="44" height="44" alt="Vercel" title="Vercel"/>&nbsp;
+      <img src="https://cdn.simpleicons.org/docker" width="44" height="44" alt="Docker" title="Docker"/>&nbsp;
+      <img src="https://cdn.simpleicons.org/kubernetes" width="44" height="44" alt="Kubernetes" title="Kubernetes"/>&nbsp;
+      <img src="https://cdn.simpleicons.org/linux/FCC624" width="44" height="44" alt="Linux" title="Linux"/>&nbsp;
+      <img src="https://cdn.simpleicons.org/git" width="44" height="44" alt="Git" title="Git"/>&nbsp;
+      <img src="https://cdn.simpleicons.org/githubactions" width="44" height="44" alt="GitHub Actions" title="GitHub Actions"/>&nbsp;
+    </td>
   </tr>
   <tr>
-    <td><b>Cloud &amp; DevOps</b></td>
-    <td><img src="https://skillicons.dev/icons?i=aws" height="22" align="center"/>&nbsp;AWS &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/cloudflare" height="22" align="center"/>&nbsp;Cloudflare &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/vercel/8b949e" height="22" align="center"/>&nbsp;Vercel &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/docker" height="22" align="center"/>&nbsp;Docker &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/kubernetes" height="22" align="center"/>&nbsp;Kubernetes &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/linux/FCC624" height="22" align="center"/>&nbsp;Linux &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/git" height="22" align="center"/>&nbsp;Git &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/githubactions" height="22" align="center"/>&nbsp;GitHub Actions</td>
+    <td width="150"><b>Blockchain</b></td>
+    <td>
+      <img src="https://cdn.simpleicons.org/ethereum/8b949e" width="44" height="44" alt="Ethereum" title="Ethereum"/>&nbsp;
+      <img src="https://cdn.simpleicons.org/solidity/8b949e" width="44" height="44" alt="Solidity" title="Solidity"/>&nbsp;
+      <img src="https://cdn.simpleicons.org/solana" width="44" height="44" alt="Solana" title="Solana"/>&nbsp;
+      <img src="https://cdn.simpleicons.org/near/8b949e" width="44" height="44" alt="NEAR" title="NEAR"/>&nbsp;
+      <img src="https://cdn.simpleicons.org/sui" width="44" height="44" alt="Sui / Move" title="Sui / Move"/>&nbsp;
+      <img src="assets/icons/flow.png" width="44" height="44" alt="Flow / Cadence" title="Flow / Cadence"/>&nbsp;
+      <img src="assets/icons/foundry.png" width="44" height="44" alt="Foundry" title="Foundry"/>&nbsp;
+      <img src="https://cdn.simpleicons.org/chainlink" width="44" height="44" alt="Chainlink" title="Chainlink"/>&nbsp;
+      <img src="https://cdn.simpleicons.org/ipfs" width="44" height="44" alt="IPFS" title="IPFS"/>&nbsp;
+    </td>
   </tr>
   <tr>
-    <td><b>Blockchain</b></td>
-    <td><img src="https://cdn.simpleicons.org/ethereum/8b949e" height="22" align="center"/>&nbsp;Ethereum &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/solidity/8b949e" height="22" align="center"/>&nbsp;Solidity &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/solana" height="22" align="center"/>&nbsp;Solana &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/near/8b949e" height="22" align="center"/>&nbsp;NEAR &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/sui" height="22" align="center"/>&nbsp;Sui / Move &nbsp;·&nbsp; <img src="assets/icons/flow.png" height="22" align="center"/>&nbsp;Flow / Cadence &nbsp;·&nbsp; <img src="assets/icons/foundry.png" height="22" align="center"/>&nbsp;Foundry &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/chainlink" height="22" align="center"/>&nbsp;Chainlink &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/ipfs" height="22" align="center"/>&nbsp;IPFS</td>
+    <td width="150"><b>AI / Agents</b></td>
+    <td>
+      <img src="https://cdn.simpleicons.org/modelcontextprotocol/8b949e" width="44" height="44" alt="MCP" title="MCP"/>&nbsp;
+      <img src="https://cdn.simpleicons.org/claude" width="44" height="44" alt="Claude" title="Claude"/>&nbsp;
+      <img src="assets/icons/openai.png" width="44" height="44" alt="OpenAI" title="OpenAI"/>&nbsp;
+      <img src="https://cdn.simpleicons.org/googlegemini" width="44" height="44" alt="Gemini" title="Gemini"/>&nbsp;
+      <img src="https://cdn.simpleicons.org/langchain/8b949e" width="44" height="44" alt="LangChain" title="LangChain"/>&nbsp;
+      <img src="https://cdn.simpleicons.org/opencv" width="44" height="44" alt="OpenCV" title="OpenCV"/>&nbsp;
+    </td>
   </tr>
   <tr>
-    <td><b>AI / Agents</b></td>
-    <td><img src="https://cdn.simpleicons.org/modelcontextprotocol/8b949e" height="22" align="center"/>&nbsp;MCP &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/claude" height="22" align="center"/>&nbsp;Claude &nbsp;·&nbsp; <img src="assets/icons/openai.png" height="22" align="center"/>&nbsp;OpenAI &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/googlegemini" height="22" align="center"/>&nbsp;Gemini &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/langchain/8b949e" height="22" align="center"/>&nbsp;LangChain &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/opencv" height="22" align="center"/>&nbsp;OpenCV</td>
-  </tr>
-  <tr>
-    <td><b>Observability</b></td>
-    <td><img src="https://cdn.simpleicons.org/prometheus" height="22" align="center"/>&nbsp;Prometheus &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/grafana" height="22" align="center"/>&nbsp;Grafana &nbsp;·&nbsp; <img src="assets/icons/signoz.png" height="22" align="center"/>&nbsp;SigNoz &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/sentry/A78BFA" height="22" align="center"/>&nbsp;Sentry</td>
+    <td width="150"><b>Observability</b></td>
+    <td>
+      <img src="https://cdn.simpleicons.org/prometheus" width="44" height="44" alt="Prometheus" title="Prometheus"/>&nbsp;
+      <img src="https://cdn.simpleicons.org/grafana" width="44" height="44" alt="Grafana" title="Grafana"/>&nbsp;
+      <img src="assets/icons/signoz.png" width="44" height="44" alt="SigNoz" title="SigNoz"/>&nbsp;
+      <img src="https://cdn.simpleicons.org/sentry/A78BFA" width="44" height="44" alt="Sentry" title="Sentry"/>&nbsp;
+    </td>
   </tr>
 </table>
 
