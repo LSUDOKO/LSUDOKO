@@ -2,7 +2,9 @@
 
 # Hi, I'm Arpit Singh
 
-I build guardrails, budgets and payment rails for autonomous AI agents.
+I build AI agents that can do real work and spend real money, with limits they can't cross and a human who can say no.
+
+<sub>Spending limits · escrow · phone harnesses · human approval &nbsp;—&nbsp; <a href="https://github.com/LSUDOKO/Reins">Reins</a> · <a href="https://github.com/LSUDOKO/KeeperCard">KeeperCard</a> · <a href="https://github.com/LSUDOKO/Phone-Senses">Phone Senses</a> · <a href="https://github.com/LSUDOKO/payrail">payrail</a> · <a href="https://github.com/LSUDOKO/agentpact">agentpact</a></sub>
 
 9× hackathon winner · LFX Mentee '25 · HPX contributor · CSE @ NIT Hamirpur
 
@@ -16,7 +18,7 @@ I build guardrails, budgets and payment rails for autonomous AI agents.
 
 I'm a B.Tech Computer Science student at **NIT Hamirpur**, working across full-stack engineering, Web3 and systems programming.
 
-Most of what I build sits in one lane: **giving autonomous AI agents money, guardrails and accountability.** Scoped spending cards, runtime firewalls, on-chain budgets an agent cannot exceed, and agents that earn their autonomy instead of being handed it. If an agent is going to hold a wallet, something has to sit between it and the money. That is what I build.
+Most of what I build sits in one lane: **giving autonomous AI agents money, guardrails and accountability.** Scoped spending cards, runtime firewalls, on-chain budgets an agent cannot exceed, phone harnesses that let an agent read your SMS, notifications and UPI payments on your own Android device, and agents that earn their autonomy instead of being handed it. If an agent is going to hold a wallet, something has to sit between it and the money. That is what I build.
 
 Alongside that I contribute to **HPX**, the C++ Standard Library for Parallelism and Concurrency, and I was an **LFX Mentee 2025** at the Linux Foundation on the Magma distributed mobile core.
 
