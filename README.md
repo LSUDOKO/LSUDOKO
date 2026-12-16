@@ -198,10 +198,14 @@ Alongside that I contribute to **HPX**, the C++ Standard Library for Parallelism
 
 **Solution archives**
 
-<a href="https://github.com/LSUDOKO/CodeForces"><img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=flat-square&logo=codeforces&logoColor=white"/></a>
-<a href="https://github.com/LSUDOKO/leetcode"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black"/></a>
-<a href="https://github.com/LSUDOKO/GEEKS_FOR_GEEKS"><img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=flat-square&logo=geeksforgeeks&logoColor=white"/></a>
-<a href="https://github.com/LSUDOKO/AtCoder-Solutions"><img src="https://img.shields.io/badge/AtCoder-222222?style=flat-square&logoColor=white"/></a>
+<table>
+  <tr>
+    <td align="center" width="140"><a href="https://github.com/LSUDOKO/CodeForces"><img src="https://cdn.simpleicons.org/codeforces" height="40"/><br/><b>Codeforces</b></a></td>
+    <td align="center" width="140"><a href="https://github.com/LSUDOKO/leetcode"><img src="https://cdn.simpleicons.org/leetcode" height="40"/><br/><b>LeetCode</b></a></td>
+    <td align="center" width="140"><a href="https://github.com/LSUDOKO/GEEKS_FOR_GEEKS"><img src="https://cdn.simpleicons.org/geeksforgeeks" height="40"/><br/><b>GeeksforGeeks</b></a></td>
+    <td align="center" width="140"><a href="https://github.com/LSUDOKO/AtCoder-Solutions"><img src="assets/icons/atcoder.png" height="40"/><br/><b>AtCoder</b></a></td>
+  </tr>
+</table>
 
 </div>
 
@@ -275,61 +279,39 @@ My daily driver, with a custom **cyberpunk-neon** skin (skins plugin), a live fi
 <table>
   <tr>
     <th align="left" width="150">Category</th>
-    <th align="center">Technologies</th>
+    <th align="left">Technologies</th>
   </tr>
   <tr>
     <td><b>Languages</b></td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=cpp,c,ts,js,go,python,rust,scala,solidity,kotlin&theme=dark&perline=10"/></td>
+    <td><img src="https://cdn.simpleicons.org/cplusplus" height="22" align="center"/>&nbsp;C++ &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/c" height="22" align="center"/>&nbsp;C &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/typescript" height="22" align="center"/>&nbsp;TypeScript &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/javascript" height="22" align="center"/>&nbsp;JavaScript &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/go" height="22" align="center"/>&nbsp;Go &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/python" height="22" align="center"/>&nbsp;Python &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/rust/8b949e" height="22" align="center"/>&nbsp;Rust &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/scala" height="22" align="center"/>&nbsp;Scala &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/solidity/8b949e" height="22" align="center"/>&nbsp;Solidity &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/kotlin" height="22" align="center"/>&nbsp;Kotlin</td>
   </tr>
   <tr>
     <td><b>Frontend &amp; 3D</b></td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=react,nextjs,threejs,tailwind,redux,html,css,figma&theme=dark&perline=8"/></td>
+    <td><img src="https://cdn.simpleicons.org/react" height="22" align="center"/>&nbsp;React &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/nextdotjs/8b949e" height="22" align="center"/>&nbsp;Next.js &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/threedotjs/8b949e" height="22" align="center"/>&nbsp;Three.js &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/tailwindcss" height="22" align="center"/>&nbsp;Tailwind CSS &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/redux" height="22" align="center"/>&nbsp;Redux &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/html5" height="22" align="center"/>&nbsp;HTML &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/css" height="22" align="center"/>&nbsp;CSS &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/figma" height="22" align="center"/>&nbsp;Figma</td>
   </tr>
   <tr>
     <td><b>Backend</b></td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=nodejs,express,django,fastapi,graphql&theme=dark&perline=8"/></td>
+    <td><img src="https://cdn.simpleicons.org/nodedotjs" height="22" align="center"/>&nbsp;Node.js &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/express/8b949e" height="22" align="center"/>&nbsp;Express &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/django/44B78B" height="22" align="center"/>&nbsp;Django &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/fastapi" height="22" align="center"/>&nbsp;FastAPI &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/graphql" height="22" align="center"/>&nbsp;GraphQL</td>
   </tr>
   <tr>
     <td><b>Databases</b></td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=postgresql,mongodb,mysql,sqlite,redis&theme=dark&perline=8"/></td>
+    <td><img src="https://cdn.simpleicons.org/postgresql" height="22" align="center"/>&nbsp;PostgreSQL &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/mongodb" height="22" align="center"/>&nbsp;MongoDB &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/mysql" height="22" align="center"/>&nbsp;MySQL &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/sqlite" height="22" align="center"/>&nbsp;SQLite &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/redis" height="22" align="center"/>&nbsp;Redis</td>
   </tr>
   <tr>
     <td><b>Cloud &amp; DevOps</b></td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=aws,cloudflare,vercel,docker,kubernetes,linux,git,githubactions&theme=dark&perline=8"/></td>
+    <td><img src="https://skillicons.dev/icons?i=aws" height="22" align="center"/>&nbsp;AWS &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/cloudflare" height="22" align="center"/>&nbsp;Cloudflare &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/vercel/8b949e" height="22" align="center"/>&nbsp;Vercel &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/docker" height="22" align="center"/>&nbsp;Docker &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/kubernetes" height="22" align="center"/>&nbsp;Kubernetes &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/linux/FCC624" height="22" align="center"/>&nbsp;Linux &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/git" height="22" align="center"/>&nbsp;Git &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/githubactions" height="22" align="center"/>&nbsp;GitHub Actions</td>
   </tr>
   <tr>
     <td><b>Blockchain</b></td>
-    <td align="center">
-      <img src="https://img.shields.io/badge/Ethereum-3C3C3D?style=flat-square&logo=ethereum&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Solana-9945FF?style=flat-square&logo=solana&logoColor=white"/>
-      <img src="https://img.shields.io/badge/NEAR-00C08B?style=flat-square&logo=near&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Move%20%7C%20Sui-6B21A8?style=flat-square"/>
-      <img src="https://img.shields.io/badge/Cadence%20%7C%20Flow-00EF8B?style=flat-square&logoColor=black"/>
-      <img src="https://img.shields.io/badge/Foundry-808080?style=flat-square"/>
-      <img src="https://img.shields.io/badge/Chainlink-375BD2?style=flat-square&logo=chainlink&logoColor=white"/>
-      <img src="https://img.shields.io/badge/IPFS-65C2CB?style=flat-square&logo=ipfs&logoColor=white"/>
-    </td>
+    <td><img src="https://cdn.simpleicons.org/ethereum/8b949e" height="22" align="center"/>&nbsp;Ethereum &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/solidity/8b949e" height="22" align="center"/>&nbsp;Solidity &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/solana" height="22" align="center"/>&nbsp;Solana &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/near/8b949e" height="22" align="center"/>&nbsp;NEAR &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/sui" height="22" align="center"/>&nbsp;Sui / Move &nbsp;·&nbsp; <img src="assets/icons/flow.png" height="22" align="center"/>&nbsp;Flow / Cadence &nbsp;·&nbsp; <img src="assets/icons/foundry.png" height="22" align="center"/>&nbsp;Foundry &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/chainlink" height="22" align="center"/>&nbsp;Chainlink &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/ipfs" height="22" align="center"/>&nbsp;IPFS</td>
   </tr>
   <tr>
     <td><b>AI / Agents</b></td>
-    <td align="center">
-      <img src="https://img.shields.io/badge/MCP-000000?style=flat-square"/>
-      <img src="https://img.shields.io/badge/x402-0E0E0E?style=flat-square"/>
-      <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white"/>
-      <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white"/>
-      <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/>
-      <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white"/>
-    </td>
+    <td><img src="https://cdn.simpleicons.org/modelcontextprotocol/8b949e" height="22" align="center"/>&nbsp;MCP &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/claude" height="22" align="center"/>&nbsp;Claude &nbsp;·&nbsp; <img src="assets/icons/openai.png" height="22" align="center"/>&nbsp;OpenAI &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/googlegemini" height="22" align="center"/>&nbsp;Gemini &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/langchain/8b949e" height="22" align="center"/>&nbsp;LangChain &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/opencv" height="22" align="center"/>&nbsp;OpenCV</td>
   </tr>
   <tr>
     <td><b>Observability</b></td>
-    <td align="center">
-      <img src="https://skillicons.dev/icons?i=prometheus,grafana&theme=dark"/>
-      <img src="https://img.shields.io/badge/SigNoz-F55036?style=flat-square"/>
-      <img src="https://img.shields.io/badge/Sentry-362D59?style=flat-square&logo=sentry&logoColor=white"/>
-    </td>
+    <td><img src="https://cdn.simpleicons.org/prometheus" height="22" align="center"/>&nbsp;Prometheus &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/grafana" height="22" align="center"/>&nbsp;Grafana &nbsp;·&nbsp; <img src="assets/icons/signoz.png" height="22" align="center"/>&nbsp;SigNoz &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/sentry/A78BFA" height="22" align="center"/>&nbsp;Sentry</td>
   </tr>
 </table>
 
@@ -383,7 +365,7 @@ My daily driver, with a custom **cyberpunk-neon** skin (skins plugin), a live fi
       </a>
     </td>
     <td align="center" width="220">
-      <img src="https://img.shields.io/badge/LFX%20Mentee%20'25-0094FF?style=for-the-badge&logo=linuxfoundation&logoColor=white" alt="LFX Mentee 2025"/><br/><br/>
+      <img src="https://cdn.simpleicons.org/linuxfoundation" width="100" alt="Linux Foundation"/><br/><br/>
       <sub><b>Magma · Linux Foundation</b></sub>
     </td>
   </tr>
@@ -399,15 +381,21 @@ My daily driver, with a custom **cyberpunk-neon** skin (skins plugin), a live fi
 
 Open to SWE internships, open-source collaboration and hackathon teams.
 
-<a href="https://arpitporfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=white"/></a>
-<a href="https://www.linkedin.com/in/arpit-singh-1a857b2a9"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://x.com/_arpit1"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"/></a>
-<a href="mailto:adoranto737@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://codolio.com/profile/LSUDOKO"><img src="https://img.shields.io/badge/Codolio-F59E0B?style=for-the-badge&logoColor=white"/></a>
-<a href="https://www.youtube.com/@LSUDOKO"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/></a>
-<a href="https://t.me/ADORANRO"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white"/></a>
-<a href="https://discord.com/users/arpit7195"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white"/></a>
-<br/><br/>
+<table>
+  <tr>
+    <td align="center" width="140"><a href="https://arpitporfolio.vercel.app/"><img src="https://cdn.simpleicons.org/vercel/8b949e" height="40"/><br/><b>Portfolio</b></a></td>
+    <td align="center" width="140"><a href="https://www.linkedin.com/in/arpit-singh-1a857b2a9"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" height="40"/><br/><b>LinkedIn</b></a></td>
+    <td align="center" width="140"><a href="https://x.com/_arpit1"><img src="https://cdn.simpleicons.org/x/8b949e" height="40"/><br/><b>X</b></a></td>
+    <td align="center" width="140"><a href="mailto:adoranto737@gmail.com"><img src="https://cdn.simpleicons.org/gmail" height="40"/><br/><b>Email</b></a></td>
+  </tr>
+  <tr>
+    <td align="center" width="140"><a href="https://codolio.com/profile/LSUDOKO"><img src="assets/icons/codolio.png" height="40"/><br/><b>Codolio</b></a></td>
+    <td align="center" width="140"><a href="https://www.youtube.com/@LSUDOKO"><img src="https://cdn.simpleicons.org/youtube" height="40"/><br/><b>YouTube</b></a></td>
+    <td align="center" width="140"><a href="https://t.me/ADORANRO"><img src="https://cdn.simpleicons.org/telegram" height="40"/><br/><b>Telegram</b></a></td>
+    <td align="center" width="140"><a href="https://discord.com/users/arpit7195"><img src="https://cdn.simpleicons.org/discord" height="40"/><br/><b>Discord</b></a></td>
+  </tr>
+</table>
+
 <img src="https://komarev.com/ghpvc/?username=LSUDOKO&style=flat-square&color=7C3AED&label=profile+views" alt="Profile views"/>
 <a href="https://github.com/LSUDOKO?tab=followers"><img src="https://img.shields.io/github/followers/LSUDOKO?style=flat-square&color=22D3EE&label=followers" alt="Followers"/></a>
 
